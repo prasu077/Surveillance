@@ -1,0 +1,66 @@
+
+============================================================
+2026-06-17 11:31:15.106500
+EVENT: Possible fall detected — Person ID 2
+Report generation failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+
+============================================================
+2026-06-17 11:31:25.030629
+EVENT: Possible fall detected — Person ID 1
+Report generation failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+
+============================================================
+2026-06-17 11:31:29.027551
+EVENT: Loitering detected — Person ID 1 stationary for 21s
+Report generation failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+
+============================================================
+2026-06-17 11:31:37.080966
+EVENT: Crowd formation — 5 people detected
+Report generation failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+
+============================================================
+2026-06-17 11:31:53.815380
+EVENT: Loitering detected — Person ID 3 stationary for 20s
+Report generation failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+
+============================================================
+2026-06-17 11:40:15.738904
+ANOMALY: Fall confirmed — Person ID 307 horizontal for 5+ frames
+Threat Level: Critical
+Observation: Person ID 307 has fallen and remained horizontal for over 5 frames, indicating a confirmed fall and potential injury or incapacitation.
+Recommended Action: Immediately dispatch first aid and security personnel to Person ID 307's location to assess condition and provide assistance.
+
+============================================================
+2026-06-17 11:53:23.161144
+ANOMALY: Fall confirmed — Person ID 2 horizontal for 5+ frames
+Threat Level: High
+Observation: Fall confirmed for Person ID 2, who has been horizontal for over 5 frames. This indicates potential injury or incapacitation requiring immediate attention.
+Recommended Action: Immediately dispatch on-site security or medical personnel to Person ID 2's location to assess their condition and provide necessary assistance.
+
+============================================================
+2026-06-17 12:03:23.377963
+ANOMALY: Loitering confirmed — Person ID 89 stationary for 45s
+Threat Level: Medium
+Observation: Person ID 89 has been stationary for 45 seconds. Prolonged inactivity could indicate distraction, unauthorized presence, or a pre-incident indicator in this monitored area.
+Recommended Action: Security personnel should monitor ID 89's activity. If loitering continues or behavior becomes suspicious, approach discreetly to assess the situation and inquire about their purpose.
+
+============================================================
+2026-06-18 16:06:19.539266
+ANOMALY: Loitering confirmed — Person ID 1 stationary for 45s
+Gemini unavailable — no report generated.
+
+============================================================
+2026-06-18 16:07:31.179770
+ANOMALY: Fall confirmed — Person ID 42 horizontal for 5+ frames
+Gemini unavailable — no report generated.
+
+============================================================
+2026-06-18 16:07:39.366505
+ANOMALY: Fall confirmed — Person ID 58 horizontal for 5+ frames
+Gemini unavailable — no report generated.
+
+============================================================
+2026-06-18 16:07:41.925255
+ANOMALY: Fall confirmed — Person ID 63 horizontal for 5+ frames
+Gemini unavailable — no report generated.
